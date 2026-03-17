@@ -6,14 +6,12 @@
     <title>Kauã Rocha - Portfólio</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
-        /* Importando fonte do Google Fonts */
         @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
 
-        /* Variáveis de Cores (Paleta Preto e Verde) */
         :root {
             --bg-color: #0d0d0d;
             --text-color: #f0f0f0;
-            --accent-color: #00ff66; /* Verde Neon */
+            --accent-color: #00ff66;
             --secondary-text: #a0a0a0;
             --button-bg: #1a1a1a;
         }
@@ -31,7 +29,6 @@
             overflow-x: hidden;
         }
 
-        /* Navbar */
         header {
             display: flex;
             justify-content: space-between;
@@ -85,7 +82,6 @@
             border: 2px solid var(--accent-color);
         }
 
-        /* Seção Hero (Principal) */
         .hero {
             display: flex;
             align-items: center;
@@ -108,7 +104,7 @@
         .hero-content h1 {
             font-size: 60px;
             font-weight: 800;
-            color: var(--accent-color); /* Verde */
+            color: var(--accent-color);
             line-height: 1.1;
             margin-bottom: 20px;
             text-transform: uppercase;
@@ -121,7 +117,6 @@
             margin-bottom: 40px;
         }
 
-        /* Botões */
         .hero-buttons {
             display: flex;
             gap: 20px;
@@ -167,7 +162,6 @@
             color: var(--bg-color);
         }
 
-        /* Redes Sociais e Contato */
         .social-icons {
             display: flex;
             gap: 20px;
@@ -194,7 +188,6 @@
             transform: translateY(-5px);
         }
 
-        /* Imagem à direita */
         .hero-image {
             flex: 1;
             display: flex;
@@ -202,7 +195,6 @@
             position: relative;
         }
 
-        /* Círculo de fundo para a imagem */
         .hero-image::before {
             content: '';
             position: absolute;
@@ -220,13 +212,11 @@
         .hero-image img {
             max-width: 100%;
             height: auto;
-            border-radius: 20px; /* Caso use uma foto quadrada, senão pode tirar */
-            /* Aqui você pode ajustar o tamanho máximo da sua foto */
+            border-radius: 20px;
             width: 450px; 
             object-fit: cover;
         }
 
-        /* Responsividade (Celulares) */
         @media (max-width: 991px) {
             .hero {
                 flex-direction: column;
@@ -234,7 +224,7 @@
                 padding: 50px 5%;
             }
             .nav-links {
-                display: none; /* Esconde o menu no mobile para simplificar */
+                display: none;
             }
             .hero-content h1 {
                 font-size: 45px;
@@ -298,7 +288,6 @@
     </section>
 
     <script>
-        // Efeito simples de console para desenvolvedores que visitarem seu site haha
         console.log("%c Olá, Dev! Tudo bem por aí?", "color: #00ff66; font-size: 20px; font-weight: bold;");
         console.log("Portfólio de Kauã Rocha - Engenharia de Computação & Full Stack.");
     </script>
